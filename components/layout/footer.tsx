@@ -42,8 +42,8 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3 text-black/70 hover:text-black transition-colors">
                 <Phone className="w-5 h-5 shrink-0 mt-0.5" />
-                <a href="https://api.whatsapp.com/send?phone=6285173378906">
-                  +6285173378906
+                <a href="https://api.whatsapp.com/send?phone=6285168618070">
+                  +6285168618070
                 </a>
               </li>
             </ul>
