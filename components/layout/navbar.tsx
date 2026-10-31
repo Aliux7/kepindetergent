@@ -48,7 +48,7 @@ const Navbar = () => {
             tentang kami
           </Link>
 
-          <Link href="https://api.whatsapp.com/send?phone=6285168618070">
+          <Link href="https://api.whatsapp.com/send?phone=6285117031653">
             <button className="cursor-pointer px-4 sm:px-6 py-2 text-sm sm:text-base flex justify-between items-center gap-2 uppercase tracking-wide border border-black text-black hover:bg-black/80 hover:text-white transition rounded-none">
               <FaWhatsapp className="size-5" />
               Hubungi Kami

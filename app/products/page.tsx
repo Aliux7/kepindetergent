@@ -152,7 +152,7 @@ export default function ProductsPage() {
                   {product.scent}
                 </p>
 
-                <Link href="https://api.whatsapp.com/send?phone=6285173378906">
+                <Link href="https://api.whatsapp.com/send?phone=6285117031653">
                   <Button
                     size="lg"
                     className="w-full bg-white/50 border border-black hover:bg-black/80 hover:text-white text-black cursor-pointer px-8 rounded-none font-light tracking-wide uppercase text-sm sm:text-base"
